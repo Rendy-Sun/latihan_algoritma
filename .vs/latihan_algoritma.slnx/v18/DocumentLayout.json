@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project C#\\latihan_algoritma\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{10A65575-D6DB-4069-9B8F-77526B69C3AA}|latihan_algoritma\\latihan_algoritma.vcxproj|E:\\Project C#\\latihan_algoritma\\latihan_algoritma\\latihan_algoritma.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{10A65575-D6DB-4069-9B8F-77526B69C3AA}|latihan_algoritma\\latihan_algoritma.vcxproj|solutionrelative:latihan_algoritma\\latihan_algoritma.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "latihan_algoritma.cpp",
+              "DocumentMoniker": "E:\\Project C#\\latihan_algoritma\\latihan_algoritma\\latihan_algoritma.cpp",
+              "RelativeDocumentMoniker": "latihan_algoritma\\latihan_algoritma.cpp",
+              "ToolTip": "E:\\Project C#\\latihan_algoritma\\latihan_algoritma\\latihan_algoritma.cpp",
+              "RelativeToolTip": "latihan_algoritma\\latihan_algoritma.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-15T12:20:52.365Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
